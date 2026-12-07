@@ -1,0 +1,152 @@
+START
+
+    // Display welcome banner
+    PRINT "======================================"
+    PRINT " COMSTACK ALPHA "
+    PRINT "======================================"
+    
+    PROMPT user to "Press Enter to continue..."
+    WAIT for user input
+
+    // Get user's name and greet them
+    PROMPT "Enter your name: "
+    READ name (remove extra spaces)
+    PRINT "Hello, " + name + "! Ready to learn something new today?"
+    PRINT "Let's get started with some general knowledge questions."
+
+    // Initialize score counter
+    SET total_score = 0
+
+    // --- QUESTION 1 ---
+    PRINT "1. A group of crows is known as:"
+    PRINT "A. A murder"
+    PRINT "B. A parliament"
+    PRINT "C. A wisdom"
+    PRINT "D. A flock"
+
+    REPEAT
+        PROMPT "Enter your answer (A, B, C, or D): "
+        READ answer (remove spaces and convert to uppercase)
+        IF answer is NOT "A", "B", "C", or "D" THEN
+            PRINT "Invalid input. Please enter only A, B, C, or D."
+        END IF
+    UNTIL answer is valid
+
+    IF answer == "A" THEN
+        PRINT "Correct!"
+        INCREMENT total_score by 1
+    ELSE
+        PRINT "Incorrect. The correct answer is A."
+    END IF
+
+    // --- QUESTION 2 ---
+    PRINT "2. Who was Theodosia Salome Okoh?"
+    PRINT "A. A Nigerian politician"
+    PRINT "B. A British actress"
+    PRINT "C. A Ghanaian Designer"
+    PRINT "D. An American musician"
+
+    REPEAT
+        PROMPT "Enter your answer (A, B, C, or D): "
+        READ answer (remove spaces and convert to uppercase)
+        IF answer is NOT "A", "B", "C", or "D" THEN
+            PRINT "Invalid input. Please enter only A, B, C, or D."
+        END IF
+    UNTIL answer is valid
+
+    IF answer == "C" THEN
+        PRINT "Correct!"
+        INCREMENT total_score by 1
+    ELSE
+        PRINT "Incorrect. The correct answer is C."
+    END IF
+
+    // --- QUESTION 3 ---
+    PRINT "3. Who is the Father of Computer Science?"
+    PRINT "A. Bill Gates"
+    PRINT "B. Charles Babbage"
+    PRINT "C. John von Neumann"
+    PRINT "D. Alan Turing"
+
+    REPEAT
+        PROMPT "Enter your answer (A, B, C, or D): "
+        READ answer (remove spaces and convert to uppercase)
+        IF answer is NOT "A", "B", "C", or "D" THEN
+            PRINT "Invalid input. Please enter only A, B, C, or D."
+        END IF
+    UNTIL answer is valid
+
+    IF answer == "D" THEN
+        PRINT "Correct!"
+        INCREMENT total_score by 1
+    ELSE
+        PRINT "Incorrect. The correct answer is D."
+    END IF
+
+    // --- QUESTION 4 ---
+    PRINT "4. Who Co-founded the Non-Profit Organization, 'Because She Can' in 2020?"
+    PRINT "A. Michelle Obama"
+    PRINT "B. Malala Yousafzai"
+    PRINT "C. Emma Watson"
+    PRINT "D. Otema Yirenkyi"
+
+    REPEAT
+        PROMPT "Enter your answer (A, B, C, or D): "
+        READ answer (remove spaces and convert to uppercase)
+        IF answer is NOT "A", "B", "C", or "D" THEN
+            PRINT "Invalid input. Please enter only A, B, C, or D."
+        END IF
+    UNTIL answer is valid
+
+    IF answer == "D" THEN
+        PRINT "Correct!"
+        INCREMENT total_score by 1
+    ELSE
+        PRINT "Incorrect. The correct answer is D."
+    END IF
+
+    // --- QUESTION 5 ---
+    PRINT "5. Who is the President of Ashesi University?"
+    PRINT "A. Dr. Kofi Annan"
+    PRINT "B. Dr. Ernest Aryeetey"
+    PRINT "C. Dr. Patrick Awuah"
+    PRINT "D. Dr. Kwame Nkrumah"
+
+    REPEAT
+        PROMPT "Enter your answer (A, B, C, or D): "
+        READ answer (remove spaces and convert to uppercase)
+        IF answer is NOT "A", "B", "C", or "D" THEN
+            PRINT "Invalid input. Please enter only A, B, C, or D."
+        END IF
+    UNTIL answer is valid
+
+    IF answer == "C" THEN
+        PRINT "Correct!"
+        INCREMENT total_score by 1
+    ELSE
+        PRINT "Incorrect. The correct answer is C."
+    END IF
+
+    // --- FINAL SCORE EVALUATION ---
+    PRINT "======================================"
+    IF total_score == 5 THEN
+        PRINT "Score: 100%"
+        PRINT "Excellent, " + name + "! You got all the answers correct."
+    ELSE IF total_score == 4 THEN
+        PRINT "Score: 80%"
+        PRINT "Great job, " + name + "! You got 4 out of 5 correct."
+    ELSE IF total_score == 3 THEN
+        PRINT "Score: 60%"
+        PRINT "Good effort, " + name + "! You got 3 out of 5 correct."
+    ELSE IF total_score == 2 THEN
+        PRINT "Score: 40%"
+        PRINT "Keep trying, " + name + "! You got 2 out of 5 correct."
+    ELSE IF total_score == 1 THEN
+        PRINT "Score: 20%"
+        PRINT "You got 1 out of 5 correct. Better luck next time!"
+    ELSE
+        PRINT "Score: 0%"
+        PRINT "You didn't get any correct answers. Don't give up, try again!"
+    END IF
+
+END
